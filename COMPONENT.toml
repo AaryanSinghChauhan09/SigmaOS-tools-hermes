@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-hermes"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools hermes component"
 upstream = []
