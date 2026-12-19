@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-hermes-maintenance
-description: Maintain SigmaOS-tools-hermes (system): tools hermes component
+description: "Maintain SigmaOS-tools-hermes (system): tools hermes component"
 ---
 
 # SigmaOS-tools-hermes Maintenance & Parity Skill
