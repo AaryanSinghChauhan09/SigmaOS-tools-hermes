@@ -7,7 +7,7 @@ description = "Hermes Agent task execution model for SigmaOS agentic workflows"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-hermes", "sigmaos-tools-hermes"]
 depends_on = []
 
 [maturity]
