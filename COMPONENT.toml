@@ -3,7 +3,7 @@ name = "SigmaOS-tools-hermes"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools hermes component"
+description = "Hermes Agent task execution model for SigmaOS agentic workflows"
 upstream = []
 
 [contract]
