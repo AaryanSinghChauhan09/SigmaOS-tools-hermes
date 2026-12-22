@@ -4,7 +4,7 @@ tools hermes component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-hermes`, `sigmaos-tools-hermes`
 - **Maturity:** Implemented
 - **Language:** rust
 
