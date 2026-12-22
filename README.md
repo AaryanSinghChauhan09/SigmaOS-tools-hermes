@@ -1,6 +1,6 @@
 # SigmaOS-tools-hermes
 
-- **Description:** tools hermes component
+- **Description:** Hermes Agent task execution model for SigmaOS agentic workflows
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~185 non-empty LOC
 - **Tests:** `tests/` present
